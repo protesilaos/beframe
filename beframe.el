@@ -5,7 +5,7 @@
 ;; Author: Protesilaos <info@protesilaos.com>
 ;; Maintainer: Protesilaos <info@protesilaos.com>
 ;; URL: https://github.com/protesilaos/beframe
-;; Version: 1.6.0
+;; Version: 1.6.1
 ;; Package-Requires: ((emacs "28.1"))
 
 ;; This file is NOT part of GNU Emacs.
@@ -563,7 +563,7 @@ Also see the other Beframe commands:
 (defun beframe-assume-buffers-selectively-all-frames (buffers)
   "Like `beframe-assume-frame-buffers-selectively' for BUFFERS in all frames."
   (interactive
-   (let* ((names (beframe--buffer-list-prompt-crm :all-frames))
+   (let* ((names (beframe--buffer-list-prompt-crm))
           (objects (beframe--buffers-name-to-objects names)))
      (list objects)))
   (beframe--modify-buffer-list nil :assume buffers))
